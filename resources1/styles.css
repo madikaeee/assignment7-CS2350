@@ -1,0 +1,170 @@
+/* darker blue #427A82
+Ligh blue #69969C
+medium 246068
+dark 0e464e
+darkest 012e34
+
+lightes pink ffb0aa
+light d4726a
+medium aa4139
+dark 801d15
+darkest 550600
+*/
+.padding{
+  width: 450px;
+  height: 100px;
+  background-color: #ffb0aa;
+  border: 10px #d4726a dashed;
+  padding: 24px 24px 24px 24px;
+  }
+ 
+
+  .padding2{
+    width: 450px;
+    height: 60px;
+    background-color: #ffb0aa;
+    border: 10px #d4726a dashed;
+    padding: 100px 75px;
+    }
+
+    .padding3{
+        width: 450px;
+        height: 60px;
+        background-color: #ffb0aa;
+        border: 10px #d4726a dashed;
+        padding: 20px 50px 80px 150px;
+        }
+
+        .margin{
+            width: 400px;
+            height: 100px;
+            background-color: #ffb0aa;
+            border: 10px #d4726a dashed;
+            padding: 24px;
+            }
+
+            .margin1{
+                width: 400px;
+                height: 60px;
+                background-color: #ffb0aa;
+                border: 10px #d4726a dashed;
+                padding: 24px;
+                margin-left: 45px;
+                }
+
+                .margin2{
+                    width: 400px;
+                    height: 60px;
+                    background-color: #ffb0aa;
+                    border: 10px #d4726a dashed;
+                    padding: 24px;
+                    margin-left: 150px;
+                    }
+
+                    .hover{
+                        background-color:#69969C;
+                        border: 5px #246068 dotted;
+                        margin: 30px 30px 30px 30px;
+                        padding:35px;
+                        width: 400px;
+                    }
+                    .hover2{
+                        background-color:#69969C;
+                        border: 5px #246068 dotted;
+                        margin: 30px 30px 30px 30px;                        padding:35px;
+                        width: 400px;
+                        transition: 4s;
+                    }
+
+                    .hover3{
+                        background-color:#69969C;
+                        border: 5px #246068 dotted;
+                        margin: 30px 30px 30px 30px;                        padding:35px;
+                        width: 400px;
+                       transition: transform 2s, top 2s;
+                    }
+
+                    .hover2:hover{
+                        background-color:#246068;
+
+                    }
+
+                    .hover3:hover {
+                        transform: scale(1.5);
+                        top: 20px;
+                    
+                    }
+                    .bg1{
+                        background-color:#ffb0aa ;
+                        color:#012e34;
+                    }
+                    .bg2{
+                        background-color: #69969C;
+                        color: #550600;
+
+                    }
+
+                    .bg3{
+                        background-color:#aa4139;
+                    color: #ffb0aa;  
+                   }
+                   .bg4{
+                    background-color:#801D15;
+                    color: #FFB0AA;
+                   }
+                   .bg5{
+                    background-color:#427A82 ;
+                    color: #aa4139;
+                   }
+
+                   .bg6{
+                    background-color:#000000;
+                    color:#FFFFFF;
+                   }
+                   
+                   .relative{
+                    position: relative;
+                    left: 40px;
+                    top: 15px;
+                   }
+                   .absolute{
+                    position: absolute;
+                    top: 30px;
+                    right: 5px;
+                   }
+                   .fixed{
+                    position: fixed;
+                    bottom: 0;
+                    right: 0;
+                    width: 300px;
+
+                   }
+                   .shadow1{
+                    
+                    box-shadow: 1px 5px #808080;
+                    border: #ccc solid 1px;
+                   }
+
+                   .shadow2{
+                    box-shadow: 1px 10px #808080;
+                    border: #ccc solid 1px;
+                   }
+
+                   .shadow3{
+                    
+                    box-shadow: 5px 1px #808080;
+                    border: #ccc solid 1px;
+                   }
+                   .shadow4{
+                    box-shadow: 10px 1px #808080;
+                    border: #ccc solid 1px;
+                   }
+                   .shadow5{
+                    box-shadow: 10px 10px 5px #808080;
+                    border: #ccc solid 1px;
+                   }
+                   .shadow6{
+                    box-shadow: 10px 10px 20px #808080;
+                    border: #ccc solid 1px;
+                   }
+

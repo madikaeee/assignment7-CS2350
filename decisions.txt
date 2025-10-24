@@ -1,0 +1,50 @@
+Common Style Decisions for Website
+color scheme:
+#9EBEAB lightest green
+#6F9E82 lighter green
+#4B8462 medium green
+#336D4A dark green
+#1C5934 darkest green
+
+peach/brown
+#FFE2D4 lightest peach
+#DCB19B light peach
+#B88469 medium
+#976146 dark
+#7C4326 darkest
+
+pink
+
+#FDD2D3 lightst pink
+#DA999B light pink
+#B6686A medium pink
+#964648 dark pink
+#7A2628 darkest pink
+
+
+background: 
+image: headerImg1.jpeg
+ lightest pink #FDD2D3
+
+font: 
+  times new roman
+
+text color:
+  #7C4326 darkest brown
+
+links: 
+ darkest green #1C5934
+  
+links on hover:
+lightest green #9EBEAB
+
+h1-h6:
+  Default Size
+  Darkest green #1C5934
+  h1 - centered
+
+margin:
+  0 5% for body
+
+padding:
+ 10px for all body

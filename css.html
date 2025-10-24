@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+
+<title>CSS concepts</title>
+
+<meta name="description"
+content="understand how CSS works">
+<meta name="keywords"
+content="CSS concepts, box model, design">
+<meta name="author" content="Madison Christensen">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="resources1/favicon.png">
+<link rel="stylesheet" type="text/css" href="allStyles.css">
+<link rel="stylesheet" type="text/css" href="resources1/styles.css">
+</head>
+<body>
+    <header>
+        <img src="resources1/headerImg1.jpeg"
+        alt="clipart computer"
+        width="200"
+        height="200">
+        <h1>Madison Christensen CS2350</h1>
+   
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="crochet1.html">Crochet</a></li>
+            <li>
+              <a href="tutorial.html">Azure Cloud Tutorial</a></li>
+            
+            <li>
+              <div class="dropdown">
+                <button>More &#x25BC;</button>
+                <div class="dropdown-content">
+                  <a href="css.html">CSS</a>
+                </div>
+              </div> 
+            </li>
+            </ul>
+            </nav>
+            </header>
+<main>
+    <h1>CSS concepts</h1>
+    <h2>CSS Box Model</h2>
+<img src="resources1/boxModel1.jpg"
+alt="css box model">
+<p>The CSS box model is a container that holds many properties
+    such as boders, padding, margins and all of the content within.
+It is used to created the layout and design of a webpage </p>
+
+<h2>Padding</h2>
+<p class="padding">Padding is used to add space around an element within
+    a boarder. The padding here shows 24px on all 4 sides, giving the
+     element the same space throughout</p>
+
+    <p class="padding2">Padding here shows the top and bottom as 100px and
+        the left and right as 75px. The top and bottom will have more
+    space on the top and bottom and less space on the left and right. </p>
+
+    <p class="padding3">Padding here shows top 20px, right 50px, bottom
+         80px, and left 150px. By doing this, space on each side will be
+          different </p>
+
+<h2>Margins</h2>
+<p class="margin">Margins are used to create space around an element
+    the outside of a boarder, rather than the inside. The margin here is
+    the default margin size
+</p>
+<p class="margin1"> This margin is 45px only on the left side</p>
+
+<p class="margin2"> this margin shows 150px on the left side</p>
+
+<h2>Hover</h2>
+<p class="hover">in CSS you can hover over specific text or an image</p>
+<p class="hover2"> you can hover over an element to change the color</p>
+<p class="hover3"> you can hover over an element to make it bigger</p>
+
+<table>
+    <caption>Color Contrast</caption>
+    <tr>
+        <th>text</th>
+        <th>background color</th>
+        <th>text color</th>
+        <th>contrast ratio</th>
+        <th>rating</th>
+         </tr>
+         <tr>
+            <td class="bg1">lorem ipsum</td>
+            <td> #ffb0aa</td>
+            <td>#012e34</td>
+            <td>8.35:1</td>
+            <td>AAA</td>
+          
+         </tr>
+         <tr>
+            <td class="bg2">lorem ipsum</td>
+            <td>#69969C</td>
+            <td>#550600</td>
+            <td>4.56:1</td>
+            <td>AA</td>
+          
+         </tr>
+         <tr>
+            <td class="bg3">lorem ipsum</td>
+            <td>#aa4139</td>
+            <td>#ffb0aa</td>
+            <td>3.41:1</td>
+            <td>fail</td>
+          
+         </tr>
+         <tr>
+            <td class="bg4">lorem ipsum</td>
+            <td>#801D15</td>
+            <td>#FFB0AA</td>
+            <td>5.72:1</td>
+            <td>AA</td>
+          
+         </tr>
+         <tr>
+            <td class="bg5">lorem ipsum</td>
+            <td>#427A82 </td>
+            <td>#AA4139</td>
+            <td>1.23:1</td>
+            <td>fail</td>
+          
+         </tr>
+         <tr>
+            <td class="bg6">lorem ipsum</td>
+            <td>#000000</td>
+            <td>#FFFFFFF </td>
+            <td>21:1</td>
+            <td>AAA</td>
+          
+         </tr>
+    </table>
+
+    <h2>Position</h2>
+    <p class="relative">Position changes when it is set to relative.
+Here the position is set to left 40px and top 15px, shifting the element
+40px from the left and and 15 from the top.
+    </p>
+    <p class="absolute">Absolute position is positioned next to its 
+        closest ancestor. As you can see, absolute position moved this element
+        from the bottom up to the h1 element
+    </p>
+    <p class="fixed">Fixed position will be in the same spot even when
+         scrolling</p>
+         <h2>Shadow</h2>
+         <p>Text shadow will give either the text or a 
+            box a 3d effect/border. the more px applied to an element, the wider the 
+            shadow will be.
+         </p>
+         <p class="shadow1"> small shadow 5px horizontal</p>
+         <p class="shadow2">big shadow 10px horizontal</p>
+
+         <p class="shadow3"> small shadow vertical</p>
+         <p class="shadow4">big shadow vertical</p>
+
+         <p> The blur property will make the box blur ligher or darker
+            depending on the px. the higher the px the lighter the 
+        shadow will be</p>
+         <p class="shadow5"> small shadow blur</p>
+         <p class="shadow6">big shadow blur</p>
+        </main>
+         <footer class="col-10">
+            <p>Email: mchristensen49@mail.weber.edu</p>
+            <a href="https://www.flaticon.com/free-icons/computer" title="computer icons">Computer icons created by Yogi Aprelliyanto - Flaticon</a>
+            <hr>
+                </footer>
+</body>
+
+</html>

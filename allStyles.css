@@ -1,0 +1,310 @@
+*{
+  box-sizing: border-box;
+}
+
+nav .dropdown{
+  position: relative;
+}
+nav .dropdown-content{
+  position: absolute;
+  display: none;
+  width: 100%;
+}
+
+nav .dropdown:hover .dropdown-content{
+  display:block;
+}
+
+nav a, nav a:link, nav a:visited nav button{
+  text-align: center;
+  font-size: 15px;
+    }
+
+nav button{
+background-color: #DCB19B;
+color: #1C5934;
+border: solid 2px #976146;
+border-radius: 24px;
+width: 100%;
+height: 50px;
+}
+
+/*mobile layout*/
+[class*="col-"]{
+  width: 100%;
+}
+
+header{
+background-color: #FDD2D3;
+ height:350px;
+}
+
+header img{
+  float: left;
+  height: 135px;
+  padding-left: 10px;
+  width:auto;
+}
+
+header h1{
+  padding-top: 5px;
+  padding-left: 200px;
+  
+  }
+
+  nav ul{
+    text-decoration: none;
+    text-align: center;
+    padding-left: 0px;
+    margin: 0;
+   
+    }
+
+    nav li{
+      display: inline-block;
+      height: 50px;
+      line-height:45px;
+     border-radius: 25px;
+     width: 100%;
+    }
+
+         main section{
+          text-align: center;
+          margin: 30px 0;
+          background-color: #FFE2D4;
+          border-left: none;
+          border-bottom: 3px solid #d4726a;
+          padding: 20px;        
+          box-shadow: -2px 2px 6px #d4726a;
+          border-radius: 10px;
+        }
+
+        aside {
+     
+          margin-top: 10px;
+                  
+          }
+
+/*mobile layout end*/
+
+/*tablet*/
+
+@media only screen and (min-width: 768px){
+
+  .col-t-1 {width: 8.33%;}
+  .col-t-2 {width: 16.66%;}
+  .col-t-3 {width: 25%;}
+  .col-t-4 {width: 33.33%;}
+  .col-t-5 {width: 41.66%;}
+  .col-t-6 {width: 50%;}
+  .col-t-7 {width: 58.33%;}
+  .col-t-8 {width: 66.66%;}
+  .col-t-9 {width: 75%;}
+  .col-t-10 {width: 83.33%;}
+  .col-t-11 {width: 91.66%;}
+  .col-t-12 {width: 100%;}
+  
+  header{
+    height:250px;
+  }
+  
+  header img {
+
+    padding-left: 15px;
+    height: 150px;
+  }
+ 
+  header h1 {
+    padding-top: 40px; 
+    padding-left: 160px;  
+  }
+  nav ul {
+    list-style-type: none;
+    float: right;
+   padding-top:15px;
+   padding-bottom: 5px;
+    }
+  
+  nav li {
+    text-decoration: none;
+    display: inline-block;
+    height: 50px; width:230px;
+    line-height: 40px;
+  }
+}
+
+/*tablet end*/
+      
+        /*destop*/
+        @media only screen and (min-width: 992px){
+        .col-1 {width: 8.33%;}
+        .col-2 {width: 16.66%;}
+        .col-3 {width: 25%;}
+        .col-4 {width: 33.33%;}
+        .col-5 {width: 41.66%;}
+        .col-6 {width: 50%;}
+        .col-7 {width: 58.33%;}
+        .col-8 {width: 66.66%;}
+        .col-9 {width: 75%;}
+        .col-10 {width: 83.33%;}
+        .col-11 {width: 91.66%;}
+        .col-12 {width: 100%;}
+
+        header{
+        height: 250px;
+        padding: 12px;
+      }
+
+      header img{
+          float: left;
+      
+      }
+      header h1{
+      padding-top: 20px;
+      padding-right: 200px;
+      }
+      
+      body{
+      padding: 10px;
+    
+      }
+      
+      nav ul{
+        text-decoration: none;
+        float: left;
+        padding-top: 10px;
+        padding-bottom: 20px;
+        text-align: center;
+        }
+      nav li{
+          text-decoration: none;
+          display: inline-block;
+          height: 50px; width: 250px;
+          padding: 25px;
+         line-height: 50px;
+         border-radius: 25px;
+        }
+      
+      
+              main section{
+                padding: 14px;
+                margin: 12px;
+              }
+      
+                aside {
+                margin-top: 100px;
+                padding: 10px;
+              }
+        }
+
+
+
+        
+
+  nav a, nav a:link, nav a:visited nav button{
+    background-color: #DCB19B;
+    color: #1C5934;
+    display: block;
+    border: solid 2px #976146;
+    border-radius: 24px;
+  }
+   nav a:hover nav button:hover{
+    background-color:#9EBEAB;
+    }
+
+    h1,h2,h3,h4,h5, h6{
+      color:#1C5934
+    }
+    h1{padding-top:50px;
+       margin-top:50px;
+    text-align: center;}
+
+   
+        a, a:link, a:visited{
+          color: #1C5934;
+        font-weight: bold;
+        text-decoration: none;
+        transition:background-color 1s;
+        }
+        a:hover{
+          background-color: #9EBEAB;
+          }
+          a:active{
+            color: #7DB09F;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background-color 1.5s;
+          }
+  
+          main section{
+            text-align: center;
+            background-color: #FFE2D4;
+            border-left: 3px solid #d4726a;
+            border-bottom: 3px solid #d4726a;
+            margin: 12px;
+            box-shadow: -2px 2px 6px #d4726a;
+            border-radius: 10px;
+          }
+  
+          main section:hover{
+            background-color: #DCB19B;
+            transition: 1s;
+          }
+
+          
+        aside {
+          background-color: #FFF;
+          text-align: center;
+          padding: 10px;
+          width: 80%;
+        }
+        
+        aside h3 {
+          color: #d4726a;
+        }
+
+        footer{
+          text-align: center;
+          padding-bottom: 5px;
+        }
+        
+  
+      
+      header h1{
+        text-align: center;
+        color: #7C4326;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      
+      body{background-color: #FDD2D3;
+      color: #7C4326;
+      font-family: 'Times New Roman', Times, serif;
+      padding: 50px;
+      margin: 0px 5%;
+      
+      }
+      aside{
+        font-family: 'Times New Roman', Times, serif;
+      }
+      footer{
+        font-family: 'Times New Roman', Times, serif;
+      }
+      
+     
+      nav a:hover{
+        background-color:#9EBEAB;
+        }
+
+        [class*="col-"] {
+          float: left;
+          padding: 15px;
+        }
+        
+        .row::after {
+          content: "";
+          clear: both;
+          display: table;
+        }
+
+     
+      
